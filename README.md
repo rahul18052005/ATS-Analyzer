@@ -79,20 +79,6 @@ The application evaluates resumes using multiple scoring components.
 
 ---
 
-# 🎯 Job Description Matching
-
-The system compares the uploaded resume against a target Job Description.
-
-The analysis includes:
-
-- Match Percentage
-- Keyword Match
-- Semantic Similarity
-- Matched Keywords
-- Missing Keywords
-- Skill Gaps
-
-
 # 🔄 Application Workflow
 
 User  
@@ -334,30 +320,6 @@ Make sure `.gitignore` contains:
     .venv/
     __pycache__/
     *.pyc
----
-
-# 🎓 Learning Outcomes
-
-This project demonstrates practical experience with:
-
-- Python
-- FastAPI
-- REST API Development
-- Streamlit
-- Natural Language Processing
-- Machine Learning
-- Semantic Search
-- Sentence Transformers
-- Generative AI
-- Large Language Models
-- Groq
-- Supabase
-- JWT Authentication
-- Resume Parsing
-- PDF Generation
-- HTML/CSS
-- Git
-- GitHub
 
 ---
 
@@ -397,4 +359,4 @@ into one complete application.
 
 ## Rahul Hor
 
-**Computer Science Engineering | AI/ML | Generative AI | RAG | Agentic AI**
+**Computer Science Engineering Student | AI/ML | MERN STACK| DSA**
